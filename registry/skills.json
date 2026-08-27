@@ -1,6 +1,6 @@
 {
   "version": "3",
-  "updated_at": "2026-03-14T19:20:19Z",
+  "updated_at": "2026-08-27T08:03:11Z",
   "skills": [
     {
       "name": "conventional-commit",
@@ -2305,6 +2305,23 @@
       "source": {
         "repo": "github/vuejs-ai/skills",
         "path": "skills/vue-testing-best-practices",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "hol-guard",
+      "description": "Use when setting up HOL Guard, protecting local AI harnesses, reviewing Guard approvals or receipts, scanning Codex plugins, skills, MCP servers, marketplace packages, or running plugin-scanner verification before release.",
+      "category": "ai",
+      "tags": [
+        "security",
+        "agents",
+        "runtime",
+        "guardrails"
+      ],
+      "license": "Apache-2.0",
+      "source": {
+        "repo": "hashgraph-online/hol-guard-plugin",
+        "path": "skills/hol-guard",
         "ref": "main"
       }
     }
